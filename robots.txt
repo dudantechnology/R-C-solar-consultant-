@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://green-energy-odisha.vercel.app/sitemap.xml
